@@ -36,7 +36,7 @@ No additional dependencies or build tools are required.
 
 ## 🌐 Live Demo
 
-**[View Website](https://YOUR_USERNAME.github.io/speech-therapist-landing/)**
+**[View Website](https://tetiana5buria.github.io/speech-therapist-landing/)**
 
 ## 🎯 Project Goals
 
